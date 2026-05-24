@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | Cyber Crime Reporting Portal & Safety Center</title>
+    <meta name="description" content="Secure, anonymous, and real-time cyber crime reporting portal. File reports, upload evidence, track complaint status, and check your security score.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Real-time Threat alert banner -->
+    
+        <span class="pulsing-dot"></span>
+        
+            
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar" id="app-navbar">
+        <a href="#home" class="nav-brand" id="brand-link">
+            <div class="nav-logo-glow">
+                <span data-icon="shield"></span>
+            </div>
+            <div class="brand-text">Cyber<span>Shield</span></div>
+        </a>
+        
+        <ul class="nav-links" id="navbar-links">
+            <li class="active"><a href="#home" id="nav-link-home"><span data-icon="home"></span>Home</a></li>
+            <li><a href="#report" id="nav-link-report"><span data-icon="report"></span>Report Crime</a></li>
+            <li><a href="#track" id="nav-link-track"><span data-icon="track"></span>Track Status</a></li>
+            <li><a href="#learn" id="nav-link-learn"><span data-icon="learn"></span>Safety Center</a></li>
+        </ul>
+
+        <div class="nav-emergency">
+            <a href="tel:1930" class="btn-emergency" id="nav-btn-emergency">
+                <span data-icon="phone"></span>
+                Emergency: 1930
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Views Container -->
+    <main>
+
+        <!-- ==========================================
+             VIEW: HOME
+             ========================================== -->
+        <section id="view-home" class="app-view active">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="badge-live">
+                        <span class="pulse-dot"></span>
+                        Live Portal Security Network
+                    </div>
+                    <h1 class="text-gradient">Secure. Anonymous.<span>Digital Justice Hub.</span></h1>
+                    <p>
+                        Report cybersecurity threats, online fraud, or cyber bullying instantly. Our encrypted intake system preserves anonymity while collecting vital evidence metrics to alert response units.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#report" class="btn btn-primary" id="hero-btn-report">
+                            <span data-icon="report"></span>File Incident Report
+                        </a>
+                        <a href="#track" class="btn btn-secondary" id="hero-btn-track">
+                            <span data-icon="track"></span>Track Complaint
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Mock Cyber Dashboard Interface -->
+                <div class="glass-panel" id="hero-dashboard-preview">
+                    <h3 style="margin-bottom: 20px; display: flex; align-items: center; gap: 8px;">
+                        <span data-icon="shield" class="text-cyan"></span>
+                        Portal Defense Status
+                    </h3>
+                    <div style="display: flex; flex-direction: column; gap: 16px;">
+                        <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">Intake Encryptor</span>
+                            <span class="text-green" style="font-weight: 600; font-size: 0.9rem;">AES-256 Active</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">Anonymous Node Tracing</span>
+                            <span class="text-cyan" style="font-weight: 600; font-size: 0.9rem;">Tor Proxy Routing Ready</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">Investigation Dispatch Unit</span>
+                            <span class="text-green" style="font-weight: 600; font-size: 0.9rem;">Average response &lt; 2h</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span style="color: var(--text-secondary); font-size: 0.9rem;">Active Threat Advisory</span>
+                            <span class="text-red" style="font-weight: 600; font-size: 0.9rem;">Level 3: Elevated Scam</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Stats Grid -->
+            <div class="dashboard-grid" id="stats-dashboard">
+                <div class="glass-panel metric-card">
+                    <span class="metric-num cyan">9,482</span>
+                    <span class="metric-label">Cases Logged (2026)</span>
+                </div>
+                <div class="glass-panel metric-card">
+                    <span class="metric-num green">94.3%</span>
+                    <span class="metric-label">Resolution Rate</span>
+                </div>
+                <div class="glass-panel metric-card">
+                    <span class="metric-num amber">28 Min</span>
+                    <span class="metric-label">Avg. Case Intake Action</span>
+                </div>
+                <div class="glass-panel metric-card">
+                    <span class="metric-num red">Level 3</span>
+                    <span class="metric-label">Current Threat Level</span>
+                </div>
+            </div>
+
+            <!-- Dashboard Visual Analytics Section -->
+            <div class="dashboard-charts-container" id="dashboard-charts-section">
+                <div class="glass-panel chart-card">
+                    <div class="chart-header">
+                        <h3>Incident Trend Analysis</h3>
+                        <span style="color: var(--text-secondary); font-size: 0.85rem;">Incident filings by month</span>
+                    </div>
+                    <div class="chart-wrapper" id="trend-chart-wrapper">
+                        <!-- Dynamic SVG Line Chart -->
+                    </div>
+                </div>
+                <div class="glass-panel chart-card">
+                    <div class="chart-header">
+                        <h3>Threat Category Distribution</h3>
+                        <span style="color: var(--text-secondary); font-size: 0.85rem;">Volume by crime classification</span>
+                    </div>
+                    <div class="chart-wrapper" id="category-chart-wrapper">
+                        <!-- Dynamic SVG Bar Chart -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Action Cards Section -->
+            <div class="action-sections">
+                <div class="glass-panel action-card" onclick="location.hash='#report'">
+                    <div class="action-icon">
+                        <span data-icon="report"></span>
+                    </div>
+                    <h3>File a Secure Report</h3>
+                    <p>Submit digital evidence of credit card fraud, phishing, impersonation, or server hack. Full metadata strip applied to uploads.</p>
+                    <a href="#report" class="text-cyan" style="font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px;">
+                        Launch Filing Wizard &rarr;
+                    </a>
+                </div>
+                <div class="glass-panel action-card urgent" onclick="location.hash='#track'">
+                    <div class="action-icon">
+                        <span data-icon="track"></span>
+                    </div>
+                    <h3>Track Incident Status</h3>
+                    <p>Enter your cryptographic tracking receipt code to monitor task assignments, timeline milestones, and investigating officer log updates.</p>
+                    <a href="#track" class="text-red" style="font-weight: 600; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px;">
+                        Access Case Tracker &rarr;
+                    </a>
+                </div>
+            </div>
+
+            <!-- Security alerts feed -->
+            <div class="alerts-feed-wrapper" id="threat-alerts">
+                <div class="alerts-feed-header">
+                    <h2>Recent Threat Advisories</h2>
+                    <a href="#learn" class="btn btn-secondary" style="font-size: 0.85rem; padding: 8px 16px;">View Defense Guides</a>
+                </div>
+                <div class="alerts-grid">
+                    <div class="feed-item critical">
+                        <div class="feed-meta">
+                            <span class="feed-tag text-red">Critical</span>
+                            <span class="feed-date">2 hours ago</span>
+                        </div>
+                        <h4>Toll Bill SMS Spoofing Campaign</h4>
+                        <p>SMS templates warning targets of overdue toll fees containing short URLs leading to credit card harvesting portals.</p>
+                    </div>
+                    <div class="feed-item warning">
+                        <div class="feed-meta">
+                            <span class="feed-tag text-amber">Warning</span>
+                            <span class="feed-date">1 day ago</span>
+                        </div>
+                        <h4>Social Media Impersonation Bots</h4>
+                        <p>High-volume automated account creations stealing recent posts to target friends for emergency cash transfers.</p>
+                    </div>
+                    <div class="feed-item">
+                        <div class="feed-meta">
+                            <span class="feed-tag text-cyan">Advisory</span>
+                            <span class="feed-date">3 days ago</span>
+                        </div>
+                        <h4>Weak Default Router Credentials</h4>
+                        <p>Network scanner activity targeting open routers using common default admin keys. Update router firmware.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             VIEW: INCIDENT REPORT WIZARD
+             ========================================== -->
+        <section id="view-report" class="app-view">
+            <div class="wizard-container">
+                <div class="wizard-header">
+                    <h2>Secure Incident Reporting</h2>
+                    <p>Follow the wizard nodes to structure your complaint data file.</p>
+                </div>
+
+                <!-- Step Progress Track Indicator -->
+                <div class="wizard-progress" id="wizard-step-progress">
+                    <div class="progress-track-fill" id="wizard-progress-bar-fill"></div>
+                    <div class="progress-step active" id="step-node-1">
+                        <div class="progress-node">1</div>
+                        <span class="progress-label">Category</span>
+                    </div>
+                    <div class="progress-step" id="step-node-2">
+                        <div class="progress-node">2</div>
+                        <span class="progress-label">Details</span>
+                    </div>
+                    <div class="progress-step" id="step-node-3">
+                        <div class="progress-node">3</div>
+                        <span class="progress-label">Evidence</span>
+                    </div>
+                    <div class="progress-step" id="step-node-4">
+                        <div class="progress-node">4</div>
+                        <span class="progress-label">Reporter</span>
+                    </div>
+                    <div class="progress-step" id="step-node-5">
+                        <div class="progress-node">5</div>
+                        <span class="progress-label">Receipt</span>
+                    </div>
+                </div>
+
+                <div class="glass-panel" id="wizard-panel-container">
+                    
+                    <!-- STEP 1: Crime Categories Selection -->
+                    <div class="wizard-step-panel active" id="step-panel-1">
+                        <h3 style="margin-bottom: 24px;">Select Incident Category</h3>
+                        <div class="categories-select-grid">
+                            <div class="cat-select-card" data-category="financial" onclick="selectCategory(this)">
+                                <div class="cat-select-icon"><span data-icon="financial"></span></div>
+                                <div class="cat-select-details">
+                                    <h4>Financial Cyber Fraud</h4>
+                                    <p>Credit card theft, online bank fraud, unauthorized money transfer, or cryptocurrency scams.</p>
+                                </div>
+                            </div>
+                            <div class="cat-select-card" data-category="phishing" onclick="selectCategory(this)">
+                                <div class="cat-select-icon"><span data-icon="phishing"></span></div>
+                                <div class="cat-select-details">
+                                    <h4>Phishing & Scams</h4>
+                                    <p>Deceptive links, fraudulent emails, lottery wins, fake invoice schemes, or text messages.</p>
+                                </div>
+                            </div>
+                            <div class="cat-select-card" data-category="identity" onclick="selectCategory(this)">
+                                <div class="cat-select-icon"><span data-icon="identity"></span></div>
+                                <div class="cat-select-details">
+                                    <h4>Identity Theft</h4>
+                                    <p>Impersonation, SSN/ID leakage, creating fake profiles using your name, or document forgery.</p>
+                                </div>
+                            </div>
+                            <div class="cat-select-card" data-category="hacking" onclick="selectCategory(this)">
+                                <div class="cat-select-icon"><span data-icon="hacking"></span></div>
+                                <div class="cat-select-details">
+                                    <h4>Hacking & Unauthorized Access</h4>
+                                    <p>Malware injection, website defacement, server intrusions, keyloggers, or database leaks.</p>
+                                </div>
+                            </div>
+                            <div class="cat-select-card" data-category="bullying" onclick="selectCategory(this)">
+                                <div class="cat-select-icon"><span data-icon="bullying"></span></div>
+                                <div class="cat-select-details">
+                                    <h4>Cyber Bullying & Harassment</h4>
+                                    <p>Stalking, cyber extortion, threatening messages, blackmail, or online defamation.</p>
+                                </div>
+                            </div>
+                            <div class="cat-select-card" data-category="social" onclick="selectCategory(this)">
+                                <div class="cat-select-icon"><span data-icon="social"></span></div>
+                                <div class="cat-select-details">
+                                    <h4>Social Media Hijacking</h4>
+                                    <p>Locked out of personal accounts, compromised emails, or two-factor bypass exploits.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Incident Form Details -->
+                    <div class="wizard-step-panel" id="step-panel-2">
+                        <h3 style="margin-bottom: 24px;">Incident Details</h3>
+                        <div class="form-group-grid">
+                            <div class="form-group">
+                                <label for="crime-date">Date of Incident <span>*</span></label>
+                                <input type="date" class="form-input" id="crime-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="crime-time">Time of Incident (Optional)</label>
+                                <input type="time" class="form-input" id="crime-time">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="crime-url">Associated URL / Website / Social Media Link</label>
+                                <input type="url" class="form-input" id="crime-url" placeholder="https://example-phishing.com/verify">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="crime-description">Detailed Description <span>*</span></label>
+                                <textarea class="form-textarea" id="crime-description" placeholder="Provide a chronological log of events. Include usernames, amount lost, phone numbers or header lines. Minimum 20 characters." required></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="suspect-info">Suspect Profile / Contact Info (Optional)</label>
+                                <textarea class="form-textarea" id="suspect-info" style="min-height: 80px;" placeholder="Add names, social handles, wallets, bank routing IDs or email addresses utilized by the attacker."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: File Evidence Uploads -->
+                    <div class="wizard-step-panel" id="step-panel-3">
+                        <h3 style="margin-bottom: 8px;">Upload Evidence</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 24px;">
+                            Drag and drop chat transcripts, email printouts, transaction screenshots, or log file payloads.
+                        </p>
+                        
+                        <!-- Drag Drop Container Zone -->
+                        <div class="drag-upload-zone" id="drag-zone">
+                            <div class="upload-icon">
+                                <span data-icon="upload"></span>
+                            </div>
+                            <p>Drag files here or <span>browse folders</span></p>
+                            <span class="upload-limit">Supports PNG, JPG, JPEG, and PDF files. Max 10MB per file.</span>
+                            <input type="file" id="evidence-input-file" accept="image/*,.pdf" style="display: none;" multiple>
+                        </div>
+                        
+                        <!-- Uploaded Files list -->
+                        <div class="uploaded-files-list" id="uploaded-files-container">
+                            <!-- Dynamic items injected via app.js -->
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: Reporter Identification -->
+                    <div class="wizard-step-panel" id="step-panel-4">
+                        <h3 style="margin-bottom: 8px;">Reporter Identification</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 24px;">
+                            Choose whether to file a fully anonymous complaint or share your identity coordinates to enable verification callbacks.
+                        </p>
+                        
+                        <div class="identity-toggle-group">
+                            <button type="button" class="identity-btn active" id="anon-btn-yes" onclick="setAnonymousReporting(true)">
+                                File Anonymously
+                            </button>
+                            <button type="button" class="identity-btn" id="anon-btn-no" onclick="setAnonymousReporting(false)">
+                                File with Verified Identity
+                            </button>
+                        </div>
+
+                        <!-- Anonymous Safeguard Alert -->
+                        <div class="anonymous-shield-banner" id="anon-shield-banner">
+                            <div style="color: var(--accent-green); flex-shrink: 0;"><span data-icon="shield"></span></div>
+                            <div>
+                                <h4>Cryptographic Anonymity Engaged</h4>
+                                <p>No IP logs, device finger-prints or personal telemetry are coupled with this intake docket. We strip EXIF geolocation fields from all uploaded images automatically.</p>
+                            </div>
+                        </div>
+
+                        <!-- Identity Fields (Hidden by default) -->
+                        <div class="form-group-grid" id="reporter-identity-inputs" style="display: none;">
+                            <div class="form-group">
+                                <label for="reporter-name">Full Legal Name <span>*</span></label>
+                                <input type="text" class="form-input" id="reporter-name" placeholder="Johnathan Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="reporter-phone">Phone Number <span>*</span></label>
+                                <input type="tel" class="form-input" id="reporter-phone" placeholder="+1 (555) 019-3824">
+                            </div>
+                            <div class="form-group">
+                                <label for="reporter-email">Email Address <span>*</span></label>
+                                <input type="email" class="form-input" id="reporter-email" placeholder="j.doe@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="reporter-state">State Jurisdiction <span>*</span></label>
+                                <select class="form-select" id="reporter-state">
+                                    <option value="" disabled selected>Select location</option>
+                                    <option value="California">California</option>
+                                    <option value="New York">New York</option>
+                                    <option value="Texas">Texas</option>
+                                    <option value="Washington">Washington</option>
+                                    <option value="Florida">Florida</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 5: Success Receipt -->
+                    <div class="wizard-step-panel" id="step-panel-5">
+                        <div class="success-card">
+                            <div class="success-badge">
+                                <span data-icon="check"></span>
+                            </div>
+                            <div>
+                                <h3 style="font-size: 1.8rem; margin-bottom: 8px;">Complaint Submitted</h3>
+                                <p style="color: var(--text-secondary);">Your complaint ledger has been generated and queued for officer dispatch.</p>
+                            </div>
+                            
+                            <!-- Receipt Info Box -->
+                            <div class="receipt-box">
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Tracking ID</span>
+                                    <div class="tracking-id-copy-box">
+                                        <span class="receipt-val text-cyan" style="font-family: monospace; font-size: 1.1rem;" id="receipt-tracking-id">CS-2026-XXXX</span>
+                                        <button type="button" class="btn-copy" onclick="copyTrackingId()">Copy</button>
+                                    </div>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Threat Classification</span>
+                                    <span class="receipt-val" id="receipt-category">Financial Fraud</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Reporting Mode</span>
+                                    <span class="receipt-val" id="receipt-reporter">Anonymous</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Incident Date</span>
+                                    <span class="receipt-val" id="receipt-date">2026-05-23</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Status</span>
+                                    <span class="receipt-val text-green" id="receipt-status">Filed</span>
+                                </div>
+                            </div>
+                            
+                            <div style="background: rgba(0, 240, 255, 0.04); border: 1px solid var(--border-glow); border-radius: 8px; padding: 16px; font-size: 0.88rem; color: var(--text-secondary); width: 100%;">
+                                <strong>⚠️ CRITICAL SAVE WARNING:</strong> Keep this Tracking ID safe! Since anonymous reports are not linked to your email, you will require this exact key to retrieve case status and read investigating officer comments.
+                            </div>
+                            
+                            <div style="display: flex; gap: 16px; margin-top: 12px; width: 100%;">
+                                <button type="button" class="btn btn-primary" style="flex: 1;" onclick="location.hash='#track'; document.getElementById('complaint-search-id').value = APP_STATE.wizard.lastSubmittedTrackingId; performTrackingSearch();">
+                                    <span data-icon="track"></span>Track Complaint Now
+                                </button>
+                                <button type="button" class="btn btn-secondary" style="flex: 1;" onclick="resetWizard();">
+                                    File Another Report
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Wizard Navigation Footer Controls -->
+                    <div class="wizard-footer" id="wizard-navigation-controls">
+                        <button type="button" class="btn btn-secondary" id="btn-wizard-prev" onclick="goToStep(APP_STATE.wizard.currentStep - 1)">
+                            Back
+                        </button>
+                        <button type="button" class="btn btn-primary" id="btn-wizard-next" onclick="validateAndProceed()">
+                            Continue
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             VIEW: COMPLAINT TRACKING
+             ========================================== -->
+        <section id="view-track" class="app-view">
+            <div class="tracking-search-box">
+                <h2>Cryptographic Case Tracking</h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 24px;">
+                    Enter your assigned 8-digit tracking key below to audit status logs and assigned investigator credentials.
+                </p>
+                <div class="search-input-wrapper">
+                    <input type="text" id="complaint-search-id" placeholder="e.g. CS-2026-8947" autocomplete="off">
+                    <button type="button" class="btn btn-primary" id="btn-search-tracking" onclick="performTrackingSearch()">
+                        <span data-icon="track"></span>Track Report
+                    </button>
+                </div>
+                
+                <!-- Quick Search Assist Buttons for user testing -->
+                <div style="margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.8rem; color: var(--text-muted);">
+                    <span>Test Cases:</span>
+                    <button class="btn-copy" onclick="document.getElementById('complaint-search-id').value = 'CS-2026-8947'; performTrackingSearch();">CS-2026-8947 (Active)</button>
+                    <button class="btn-copy" onclick="document.getElementById('complaint-search-id').value = 'CS-2026-1142'; performTrackingSearch();">CS-2026-1142 (Resolved)</button>
+                </div>
+            </div>
+
+            <!-- Search Result Details Grid (hidden by default) -->
+            <div class="tracking-results-panel" id="tracking-results-panel">
+                <div class="tracking-summary-grid">
+                    
+                    <!-- Left Column: Case details and Timeline progression -->
+                    <div class="glass-panel" id="tracking-details-box">
+                        <h3 style="border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center;">
+                            Case Investigation Details
+                            <span class="text-cyan" style="font-size: 0.9rem;" id="track-val-id">CS-2026-XXXX</span>
+                        </h3>
+                        
+                        <div class="receipt-box" style="margin-bottom: 32px; border-style: solid;">
+                            <div class="receipt-row">
+                                <span class="receipt-label">Classification Category</span>
+                                <span class="receipt-val" id="track-val-cat">Financial Fraud</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span class="receipt-label">Intake Identity Mode</span>
+                                <span class="receipt-val" id="track-val-reporter">Anonymous Reporter</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span class="receipt-label">Current Stage</span>
+                                <span class="receipt-val" id="track-val-status">Active Review</span>
+                            </div>
+                        </div>
+
+                        <!-- Progress timeline component -->
+                        <h4>Case Action Timeline</h4>
+                        <ul class="timeline-list" id="track-timeline-list">
+                            <!-- Dynamic items injected via app.js -->
+                        </ul>
+
+                        <!-- Case Communications and Actions -->
+                        <div class="case-management-section" style="margin-top: 32px; border-top: 1px solid var(--border); padding-top: 24px;">
+                            <h4 style="margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                                <span data-icon="message"></span>Reporter Updates & Case Actions
+                            </h4>
+                            
+                            <!-- Comment submission box -->
+                            <div class="comment-submission-box" id="case-comment-form" style="margin-bottom: 24px;">
+                                <textarea id="case-comment-input" class="form-textarea" placeholder="Add a new update or provide additional evidence notes to the investigating officer..." style="min-height: 80px; margin-bottom: 12px;"></textarea>
+                                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+                                    <span style="font-size: 0.8rem; color: var(--text-muted);">Updates are encrypted and appended to the ledger timeline.</span>
+                                    <button type="button" class="btn btn-secondary" onclick="submitCaseComment()" style="padding: 8px 16px; font-size: 0.85rem; display: inline-flex; align-items: center;">
+                                        <span data-icon="send"></span>Submit Update
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <!-- Case withdraw buttons -->
+                            <div class="case-danger-zone" id="case-danger-actions" style="border: 1px solid rgba(255, 56, 92, 0.15); background: rgba(255, 56, 92, 0.02); border-radius: 8px; padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+                                <div>
+                                    <h5 class="text-red" style="margin-bottom: 4px; font-size: 0.95rem; font-weight: 700;">Request Case Withdrawal</h5>
+                                    <p style="font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 0;">Once withdrawn, investigation audits will cease and case files are permanently anonymized.</p>
+                                </div>
+                                <button type="button" class="btn btn-danger" onclick="confirmCaseWithdrawal()" style="padding: 8px 16px; font-size: 0.85rem; flex-shrink: 0;">
+                                    Withdraw Complaint
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Assigned Officer Profile -->
+                    <div style="display: flex; flex-direction: column; gap: 24px;">
+                        <div class="glass-panel officer-card" id="tracking-officer-box">
+                            <h4 style="border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 8px;">
+                                Assigned Investigating Officer
+                            </h4>
+                            <div class="officer-header">
+                                <div class="officer-avatar">
+                                    CC
+                                </div>
+                                <div class="officer-meta">
+                                    <h5 id="track-officer-name">Inspector Evelyn Vance</h5>
+                                    <p id="track-officer-rank">Cyber Crime Unit - Lead Investigator</p>
+                                </div>
+                            </div>
+                            
+                            <div class="officer-contact-details">
+                                <div class="officer-contact-row">
+                                    <span data-icon="shield"></span>
+                                    <span>Officer Email: <strong id="track-officer-email" class="text-cyan">e.vance@cybershield.gov</strong></span>
+                                </div>
+                                <div class="officer-contact-row">
+                                    <span data-icon="phone"></span>
+                                    <span>Division Contact: <strong id="track-officer-phone">+1 (555) 019-3824</strong></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Safety Box Alert -->
+                        <div class="glass-panel" style="border: 1px solid var(--border-green-glow); background: rgba(0, 255, 136, 0.02);">
+                            <h4 class="text-green" style="margin-bottom: 10px;">Security Verification</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.85rem;">
+                                If you are contacted by anyone claiming to be a Cyber Crime Investigator, confirm their contact coordinates match the details on this official tracking panel. Investigators will never request payment, passwords, or recovery codes.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             VIEW: SAFETY CENTER & QUIZ
+             ========================================== -->
+        <section id="view-learn" class="app-view">
+            <h2 style="font-size: 2.2rem; margin-bottom: 12px; text-align: center;">Cyber Defense Center</h2>
+            <p style="color: var(--text-secondary); text-align: center; margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Arm yourself with defense checklists or evaluate your current cyber safety score against social engineering threat models.
+            </p>
+
+            <!-- Cyber Threat Intelligence Scanner card -->
+            <div class="glass-panel scanner-wrapper" style="margin-bottom: 48px;">
+                <div class="scanner-header">
+                    <div style="display: flex; align-items: center; gap: 12px;">
+                        <div class="scanner-header-icon" style="color: var(--accent-cyan); display: flex;"><span data-icon="scan"></span></div>
+                        <div>
+                            <h3>Cyber Threat Intelligence Scanner</h3>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0;">Audit suspicious domains, IP addresses, or email senders against active threat feeds.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="scanner-input-group" style="margin-top: 24px; display: flex; gap: 12px;">
+                    <div style="position: relative; flex: 1;">
+                        <input type="text" id="scanner-input" class="form-input" placeholder="Enter IP address, domain (e.g. secure-login-bank.com), or email sender..." style="padding-left: 16px;">
+                    </div>
+                    <button type="button" class="btn btn-primary" id="btn-run-scan" onclick="runThreatScan()">
+                        <span data-icon="scan"></span>Scan Target
+                    </button>
+                </div>
+                
+                <!-- Scanning animation loader -->
+                <div class="scanner-loader" id="scanner-loader-status" style="display: none; align-items: center; justify-content: center; gap: 12px; margin-top: 32px; padding: 24px; border: 1px dashed var(--border); border-radius: 8px;">
+                    <div class="spin-container" style="color: var(--accent-cyan); display: flex;"><span data-icon="loader"></span></div>
+                    <span style="font-size: 0.95rem; font-weight: 500; color: var(--text-secondary);">Querying global threat feeds and WHOIS registrars...</span>
+                </div>
+                
+                <!-- Scan results panel (hidden by default) -->
+                <div class="scanner-results" id="scanner-results-container" style="display: none; margin-top: 32px; border-top: 1px solid var(--border); padding-top: 24px;">
+                    <div class="scanner-results-grid" style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px;">
+                        <div class="scanner-report-details">
+                            <h4 style="margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                                <span class="scanner-status-dot" id="scanner-status-dot"></span>
+                                Target Report: <span id="scanner-target-name" class="text-cyan">secure-login-bank.com</span>
+                            </h4>
+                            <div class="receipt-box" style="border-style: solid; margin-bottom: 0;">
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Threat Classification</span>
+                                    <span class="receipt-val" id="scanner-threat-class" style="font-weight: 600;">Phishing Host</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Confidence Score</span>
+                                    <span class="receipt-val text-red" id="scanner-confidence-score">98% High Risk</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Blacklist Listings</span>
+                                    <span class="receipt-val text-red" id="scanner-blacklist-count">5 Listings Found</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Registrar Age</span>
+                                    <span class="receipt-val" id="scanner-domain-age">2 days old (Created 2026-05-21)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scanner-advisory-box" id="scanner-advisory-box" style="background: rgba(255, 56, 92, 0.03); border: 1px solid rgba(255, 56, 92, 0.2); border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 8px;">
+                            <h4 class="text-red" style="display: flex; align-items: center; gap: 6px; font-size: 1.1rem; margin-bottom: 0;">
+                                <span data-icon="alert"></span>Threat Advisory
+                            </h4>
+                            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 0;" id="scanner-advisory-text">
+                                This domain has been registered very recently and matches active banking phishing campaign patterns. Do not submit credentials.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="learn-grid">
+                
+                <!-- Left Column: Educational Accordions -->
+                <div class="guide-accordion" id="educational-accordions">
+                    <div class="acc-item open" id="acc-item-1">
+                        <div class="acc-header" onclick="toggleAccordion(this)">
+                            <h4>How to Spot Phishing Scams</h4>
+                            <div class="acc-icon"><span data-icon="info"></span></div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="acc-content">
+                                <p>Phishing is a cyber attack that uses spoofed messages to trick you into revealing access tokens or bank passwords.</p>
+                                <ul>
+                                    <li><strong>Sender Identity:</strong> Always expand the details panel to check the actual sender domain, not just the name.</li>
+                                    <li><strong>Forced Urgency:</strong> Messages warning of immediate account lockouts or fines are primary flags.</li>
+                                    <li><strong>Malicious Hyperlinks:</strong> Hover over the link to verify the exact host address (e.g., look for typos like "paypa1.com" instead of "paypal.com").</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="acc-item" id="acc-item-2">
+                        <div class="acc-header" onclick="toggleAccordion(this)">
+                            <h4>Securing Accounts with MFA/2FA</h4>
+                            <div class="acc-icon"><span data-icon="info"></span></div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="acc-content">
+                                <p>Multi-Factor Authentication adds a secondary validation gate, safeguarding access even if your password is stolen.</p>
+                                <ul>
+                                    <li><strong>Avoid SMS 2FA:</strong> SMS codes can be hijacked using SIM-swapping attacks. Use software authenticators.</li>
+                                    <li><strong>Authenticator Apps:</strong> Use Google Authenticator, Authy, or Microsoft Authenticator.</li>
+                                    <li><strong>Backup Keys:</strong> Always save recovery keys offline in a physical, secure space.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="acc-item" id="acc-item-3">
+                        <div class="acc-header" onclick="toggleAccordion(this)">
+                            <h4>Recognizing Social Engineering</h4>
+                            <div class="acc-icon"><span data-icon="info"></span></div>
+                        </div>
+                        <div class="acc-body">
+                            <div class="acc-content">
+                                <p>Social Engineering exploits human psychology to manipulate you into bypassing standard security processes.</p>
+                                <ul>
+                                    <li><strong>Pretexting:</strong> Attackers construct a fake emergency (e.g. boss needing urgent gift cards).</li>
+                                    <li><strong>Baiting:</strong> Offering free downloads or items that execute trojans on download.</li>
+                                    <li><strong>Verification:</strong> Always verify unexpected requests via a separate communication line (e.g., phone call).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Quiz -->
+                <div class="glass-panel quiz-widget" id="security-quiz-container">
+                    
+                    <!-- Intro Screen -->
+                    <div class="quiz-intro-screen active" id="quiz-intro">
+                        <div class="quiz-badge">
+                            <span data-icon="shield"></span>
+                        </div>
+                        <h3>Cyber Safety Quiz</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                            Test your defense mechanisms and check if you are vulnerable to modern social engineering tactics.
+                        </p>
+                        <button type="button" class="btn btn-primary" id="btn-start-quiz" onclick="startQuiz()">
+                            Start Quiz
+                        </button>
+                    </div>
+
+                    <!-- Question Screen -->
+                    <div class="quiz-question-screen" id="quiz-questions">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary);" id="quiz-progress-text">Question 1 of 4</span>
+                            <span class="badge-live" style="margin-bottom: 0;">Quiz Active</span>
+                        </div>
+                        <div class="quiz-progress-bar">
+                            <div class="quiz-progress-fill" id="quiz-progress-bar-fill"></div>
+                        </div>
+                        
+                        <h4 style="font-size: 1.15rem; min-height: 56px;" id="quiz-question-text">Question text goes here?</h4>
+                        
+                        <div class="quiz-answers-list" id="quiz-options-container">
+                            <!-- Injected dynamically -->
+                        </div>
+
+                        <div class="quiz-explanation-box" id="quiz-explanation-box">
+                            <!-- Injected dynamically -->
+                        </div>
+
+                        <button type="button" class="btn btn-primary" id="btn-quiz-next" style="display: none; width: 100%;" onclick="nextQuizQuestion()">
+                            Next Question
+                        </button>
+                    </div>
+
+                    <!-- Result Screen -->
+                    <div class="quiz-result-screen" id="quiz-results">
+                        <div class="quiz-score-circle" id="quiz-score-circle">
+                            4<span>/ 4</span>
+                        </div>
+                        <h3>Assessment Completed</h3>
+                        <div class="metric-num text-green" style="font-size: 1.4rem; font-weight: 700; margin: 8px 0;" id="quiz-ranking-title">
+                            Cyber Security Specialist
+                        </div>
+                        <p style="color: var(--text-secondary); font-size: 0.88rem; max-width: 320px;" id="quiz-result-description">
+                            Outstanding! You demonstrated an expert grasp of digital security fundamentals.
+                        </p>
+                        <button type="button" class="btn btn-secondary" style="margin-top: 12px; width: 100%;" onclick="initQuiz()">
+                            Retake Quiz
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating Chatbot Assistant Widget -->
+    <div class="chat-widget-wrapper" id="chatbot-assistant">
+        <button type="button" class="chat-trigger-btn" id="btn-chatbot-toggle" onclick="toggleChatbot()">
+            <span data-icon="info"></span>
+        </button>
+        
+        <div class="chat-panel" id="chat-panel">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-bot-avatar">
+                        <span data-icon="shield"></span>
+                    </div>
+                    <div>
+                        <h4>Portal Assistant</h4>
+                        <span class="chat-bot-status">Online</span>
+                    </div>
+                </div>
+                <button type="button" class="chat-close-btn" onclick="toggleChatbot()">
+                    <span data-icon="close"></span>
+                </button>
+            </div>
+            
+            <!-- Conversation Screen -->
+            <div class="chat-messages" id="chat-messages">
+                <div class="chat-msg bot">
+                    Hello! I'm your CyberShield virtual helper. I can direct you to reporting tools, helpline numbers, or offer safety advice. How can I help you?
+                </div>
+            </div>
+            
+            <!-- Dynamic suggestion chips -->
+            <div class="chat-chips" id="chatbot-chips">
+                <div class="chat-chip" onclick="handleChatChip('Helpline numbers')">Emergency Hotline</div>
+                <div class="chat-chip" onclick="handleChatChip('Report money lost')">Financial Scam Help</div>
+                <div class="chat-chip" onclick="handleChatChip('How to report anonymously')">Anonymous Safety</div>
+                <div class="chat-chip" onclick="handleChatChip('Protect account')">Lockout Tips</div>
+            </div>
+            
+            <!-- Chat Input form -->
+            <div class="chat-input-area">
+                <input type="text" id="chat-input-field" placeholder="Ask about reports, helpline..." autocomplete="off">
+                <button type="button" class="chat-send-btn" id="btn-chat-send" onclick="sendChatMessage()">
+                    <span data-icon="send"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Dialog Modal Component (Premium Glassmorphic Alert replacement) -->
+    <div class="custom-modal-backdrop" id="custom-alert-modal" style="display: none;">
+        <div class="glass-panel custom-modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title" style="display: flex; align-items: center; gap: 8px; margin-bottom: 0;">
+                    <span id="modal-title-icon" class="text-cyan" style="display: flex;"><span data-icon="shield"></span></span>
+                    <span id="modal-title-text">Portal Alert</span>
+                </h3>
+                <button type="button" class="modal-close-btn" onclick="closeCustomAlert()">&times;</button>
+            </div>
+            <div class="modal-body" style="margin-top: 16px; margin-bottom: 24px;">
+                <p id="modal-message" style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 0;"></p>
+            </div>
+            <div class="modal-footer" style="display: flex; justify-content: flex-end;">
+                <button type="button" class="btn btn-primary" id="modal-btn-confirm" onclick="closeCustomAlert()" style="padding: 8px 20px; font-size: 0.9rem;">Acknowledge</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Script bindings -->
+    <script src="js/icons.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
